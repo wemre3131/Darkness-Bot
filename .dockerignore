@@ -1,0 +1,8 @@
+node_modules
+.git
+.env
+config.json
+data/db.json
+backups/*.json
+transcripts/*
+npm-debug.log*

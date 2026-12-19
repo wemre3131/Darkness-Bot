@@ -1,0 +1,10 @@
+{
+  "bot": {
+    "color": "#5865F2",
+    "footer": "Darkness-Bot",
+    "owners": ["YOUR_USER_ID"]
+  },
+  "defaults": {
+    "prefix_note": "This bot uses slash commands. Run /setup to configure per-server features."
+  }
+}

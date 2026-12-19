@@ -1,0 +1,124 @@
+{
+  "scamNuker": {
+    "blockedWords": [
+      "*check my bi0",
+      "*check my bi0*",
+      "check my bio 😁",
+      "discordapp.com/invite\\*",
+      "*girl in cam* *https://steamcomumnity.com/*",
+      "https://u.to/i1YTIQ",
+      "*https://www.roblox.com.kg*",
+      "*is in cam naked*",
+      "*join girl in cam*",
+      "*media.discordapp.net/attachments/1294380382661116045/*",
+      "*on cam look*",
+      "*she in cam look*",
+      "she's squirting*",
+      "*steamcommunity.com/gift*",
+      "*stenmcommnunnity.com*",
+      "wtf this girl doing... *"
+    ],
+    "allowedWords": [
+      "https://steamcommunity.com/*"
+    ]
+  },
+  "discordNsfwScamBlockers": {
+    "regexPatterns": [
+      "(nude(s|z)?|teen(s|z)?|sex|porn|xxx|leak(s|z)?|onlyfans|tiktok|🔞).*\\n*(https:\\/\\/)?(discord\\.gg\\/|discord\\.com\\/invite\\/)",
+      "(https:\\/\\/)?(discord\\.gg\\/|discord\\.com\\/invite\\/)(.){0,8}(nude(s|z)?|teen(s|z)?|sex|porn|xxx|leak(s|z)?|onlyfans|tiktok)"
+    ]
+  },
+  "robloxPhishing": {
+    "regexPatterns": [
+      "roblox\\.com\\/users\\/1.*]\\(https:\\/\\/shrturl\\.biz"
+    ]
+  },
+  "steamPhishing": {
+    "regexPatterns": [
+      "steamcommunity\\.com\\/.*\\]\\(https:\\/\\/(exi\\.link|sc\\.link|bit\\.ly|u\\.to|cutt\\.ly|udhdh\\.site|qptr\\.ru|bitly\\.cx|envs\\.sh|shorturl\\.at|gg\\.gg|hurlurl\\.com|t\\.ly)",
+      "(\\$|steam|gift).*\\s(\\[steam.*\\]\\(.*\\))",
+      "(\\$.*steam|\\$.*gift).*\\s(http(s?)\\:\\/\\/st)",
+      "https:\\/\\/s[ctz]y?[ace][aemnu][a-z]{1,4}o[mn][a-z]{4,8}[iy][a-z]?\\.com\\/"
+    ]
+  },
+  "mrBeastCasinoBlocker": {
+    "regexPatterns": [
+      "(.*\\.discordapp\\.(net|com)\\/attachments\\/[0-9]{18,19}\\/[0-9]{18,19}\\/([1-4]|image)\\.(png|jpg).*\\s*){4}"
+    ]
+  },
+  "hardCustomWords": {
+    "blockedWords": [
+      "🇳🇮🇬🇬🇪🇷", "*1gga*", "aggin", "beaner", "chank", "chigga", "ching chong", "chink", "chinks", "coon",
+      "*f@g*", "f@g", "f2ggot", "f4g", "fag", "faggot*", "fagot", "fags", "fags*", "figger", "fniger", "fnigers",
+      "*gg3r", "*igga*", "JIGABOO", "jiggaboo", "kyke*", "kyke", "*lgga*", "moon cricket", "n!g*", "N11G3RS",
+      "n1gg3r", "n1gger", "nega", "negar", "neggar", "*negger*", "NEGGER*", "Neggers", "neggir", "negro", "nga*",
+      "ngga*", "*n*gger*", "n*gger*", "ngger*", "n*ggers", "nibber", "niccker", "nicker*", "nickher*", "nig", "nig||*",
+      "niga*", "niger*", "nigg*", "*nigger*", "nigger", "*nigger", "*NIGGER*", "*nigha*", "nigher", "*nighty_z*",
+      "niglet", "nigr*", "nigr", "*niqqer*", "ni⁥g⁥⁥⁥ge⁥⁥r", "njggers", "nlgger", "ntupid sigga", "ntupid sigger",
+      "numb digga", "numb digger", "nxger*", "nіgger", "nіggers", "nіggеr", "porch monkey", "reggin", "rigga",
+      "sreggin", "stupid digger", "*theync.com*", "trann*", "trannie", "tranny", "v1gger", "veneco", "vigger",
+      "whigger", "wigger", "zhid", "zhyd", "*卐*"
+    ],
+    "allowedWords": [
+      "ciggarete", "ciggaretes", "ciggarette", "ciggarettes", "diggable", "Main coon", "maincoon", "Maine Coon",
+      "mainecoon", "*n g*", "nag", "nega*", "Niger", "Nigeria", "Nigerian", "nog", "*schwarzenegger*", "tranna", "digga"
+    ]
+  },
+  "mediumCustomWords": {
+    "blockedWords": [
+      "back shot*", "backshot*", "bj", "blowjob", "boner*", "boob*", "boobs", "clit", "clitoris", "cock", "cocks",
+      "coem", "coems", "coom", "cooming", "cp", "cum*", "cuming*", "cummies", "cummy", "cunny", "*cutt.us*", "cvm*",
+      "dildo*", "e-sex", "*e621.net*", "edging", "ejaculat*", "esex", "fleshlight", "foid", "footjob", "foreskin",
+      "g string", "g00n", "goon*", "handjob", "hent", "hentai", "hitler", "https://pnrtscr.com/ck08e6", "ishowmeat",
+      "jelq*", "*jerkmate*", "jiz*", "jizz*", "jork*", "koom", "kum", "kvm", "loli", "lolicon", "lolli", "lollicon",
+      "masterbait", "masterbate*", "masturb*", "masturbate", "nazi", "nazis", "niger", "nnn", "no nut", "nut nov*",
+      "nutted", "nutting", "oil up", "oiled up", "oiling up", "only fans*", "*only-fans*", "onlyfans", "onlyfans*",
+      "*p0rn*", "p0rn", "peenus", "*penis*", "penus", "*porn*", "porn", "pornhub", "*pornhub.com*", "pron", "pronhub",
+      "rape", "raped", "raping", "reape", "seemen", "seggs*", "semen", "sex", "smegma", "smegma*", "smex", "sperm",
+      "tiddie", "tiddies", "tiddy", "tit", "titi*", "tits*", "titties", "titty", "troon", "troons", "vagina*", "vegina"
+    ],
+    "regexPatterns": [
+      "ni?g?\\|\\|.*\\|\\|"
+    ],
+    "allowedWords": [
+      "accumul*", "booboo", "cacuminal", "caecum", "cecum", "*circum*", "cockroach", "costard", "cumarin", "cumarins",
+      "*cumb*", "cumber", "cumberbund*", "cumbia", "*cumen*", "*cumin", "cumin", "cummins", "cumquat", "cumquats",
+      "cumshaw", "cumshaws", "*cumul*", "cumuli", "curcuma", "curcumas", "decuman", "*document*", "guaiacum",
+      "guaiacums", "guaiocums", "*icum*", "kvm", "locum", "locums", "*nicum*", "puss in boots", "*scum*", "scummy",
+      "talcum", "talcums", "*ticum*", "titan*", "tition*", "*unixporn*"
+    ]
+  },
+  "softCustomWords": {
+    "blockedWords": [
+      "*.cf/*", "*.ga/*", "*.gq/*", "*.ml/*", "*.nz/*", "*.tk/*", "*@everyone*", "*@here*", "*barefoot.pics*",
+      "child diddl*", "d0cksbi*", "d0x*", "db1n", "dbin", "diddy", "dih", "dihk*", "*discord.com/application-directory/*",
+      "*discord.com/billing*", "*discord.com/discovery/applications*", "*discord.com/gift*", "*discord.com/invite/*",
+      "discord.com/invite\\*", "*discord.com/oauth2/authorize*", "*discord.gg/*", "*discord.gg\\*", "*discord.gift/*",
+      "*discord.new/*", "*discord.nfp.is/*", "*discordapp.com/invite/*", "*discordapp.com/invite\\*", "dob1n", "dobin",
+      "docksbi*", "dox*", "dox", "*doxbin*", "doxed", "doxing", "doxx", "doxxed", "doxxing", "*drop ship*",
+      "*dropship*", "dxb1n", "dxbin", "dxxed", "*ed.tc*", "epstein", "*ezstat.ru*", "fucktard*", "*gamer.hair*",
+      "*gamer.tattoo*", "*grabify.link*", "groom*", "*gyat*", "hawk tuah", "horny", "*https://\\discord.gg\\/*",
+      "*imagevault.cloud*", "incest", "*iplis.ru*", "*iplog.co*", "*iplogger.cn*", "*iplogger.co*", "*iplogger.com*",
+      "*iplogger.info*", "*iplogger.org*", "*iplogger.ru*", "kid diddl*", "kill urself", "kill yourself", "kkk", "kys",
+      "*maper.info*", "*massive.boats*", "*massive.mom*", "*mymassive.store*", "*mymassive.top*", "*mymassive.yachts*",
+      "*myprivate.pics*", "n word", "n-word", "*noodshare.pics*", "nude*", "nword", "*opensea.io/*", "*plz.life*",
+      "retard*", "retarted", "*screenshare.pics*", "*sellix.io/*", "*shareit.pics*", "*shipment.website*", "sped",
+      "*stonks.boats*", "*stonks.fun*", "*stopify.co*", "*sugma.mom*", "swastika", "*t.me/*", "tard", "tarded",
+      "*telegram.com/*", "*telegram.me/*", "*temu.*", "*temu.com*", "*temu.com/s/*", "*toes.beauty*", "*tuah",
+      "*whatsapp.com*", "*wl.gl*", "*yip.su*", "*yum.mom*", "zoophile"
+    ],
+    "regexPatterns": [
+      "discord\\.(com[\\\\/\\\\]invite|gg)[\\\\/\\\\].*",
+      "<(?:https?|ht|tp|://|discord|\\.gg)[^>]*\\n[^>]*>",
+      "discord(app)?\\.com[\\\\/\\\\]invite[\\\\/\\\\].*|discord\\.gg[\\\\/\\\\].*"
+    ],
+    "allowedWords": [
+      "!ban dox*", "!kick dox*", "!warn dox*", "*avatar_decor*", "bastard", "bastardies", "bastardise", "bastardize",
+      "bustard", "café", "custard", "custards", "dastard", "dastardly", "*discord.com/events/820745488231301210/*",
+      "*discord.gg/ntts", "*discord.gg/ntts?event=*", "https://discord.gg/ntts", "leotard", "leotards", "mustard",
+      "mustards", "sped up", "stardew", "stardom", "stardust", "superstardoms", "tardigrade", "tardigrades",
+      "tardiness", "tardive", "unitard", "unitards"
+    ],
+    "notes": "IMPORTANT: Customize server-specific allowed words (event links, vanity invite) for your own server. The ntts/820745488231301210 entries are examples from the source list."
+  }
+}
