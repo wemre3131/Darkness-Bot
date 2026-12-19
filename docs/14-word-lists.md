@@ -1,5 +1,5 @@
 # 14. Word lists & scam blockers
-
+## The wordlist is from No Text To Speech ➖ https://www.youtube.com/@NoTextToSpeech
 All content rules live in [`data/automod-words.json`](../data/automod-words.json). This tutorial explains the file format and how to tune it for your server.
 
 ## Groups
