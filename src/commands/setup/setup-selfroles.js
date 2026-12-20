@@ -9,10 +9,10 @@ export default {
     .addSubcommand(sc => sc.setName('create').setDescription('Create a self-role panel')
       .addChannelOption(o => o.setName('channel').setDescription('Channel to send the panel').setRequired(true))
       .addStringOption(o => o.setName('title').setDescription('Panel title').setRequired(true))
-      .addStringOption(o => o.setName('description').setDescription('Panel description'))
       .addStringOption(o => o.setName('roles').setDescription('Comma-separated role mentions/IDs (max 25)').setRequired(true))
       .addStringOption(o => o.setName('mode').setDescription('Button (one role per button) or Select menu').setRequired(true).addChoices(
-        { name: 'Buttons', value: 'buttons' }, { name: 'Select Menu', value: 'select' })))
+        { name: 'Buttons', value: 'buttons' }, { name: 'Select Menu', value: 'select' }))
+      .addStringOption(o => o.setName('description').setDescription('Panel description')))
     .addSubcommand(sc => sc.setName('list').setDescription('List self-role panels'))
     .addSubcommand(sc => sc.setName('delete').setDescription('Delete a self-role panel').addStringOption(o => o.setName('message_id').setDescription('Panel message ID').setRequired(true)))
     .setDefaultMemberPermissions(PermissionFlagsBits.ManageGuild),
